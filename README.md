@@ -2,7 +2,7 @@
 
 Локальный десктопный трекер пройденных игр, бэклога и игровых достижений для Windows.
 
-### 👉 [Скачать установочник Chronicle v1.0 для Windows](https://github.com)
+### 👉 [Скачать установочник Chronicle v1.0 для Windows](https://github.com/MorrowKing/Chronicle/releases/download/v1.0/Chronicle_Setup_v1.0.exe)
 
 ### Возможности:
 - **Автопоиск по базе RAWG:** автоматическая подгрузка обложек, описаний и года выхода игры.
@@ -12,5 +12,5 @@
 - **Полная автономность:** база данных хранится локально на вашем ПК в `%APPDATA%\Chronicle`, есть экспорт и восстановление в один клик.
 
 ### Как начать пользоваться:
-1. Скачайте и запустите `Chronicle_Setup_v1.0.exe` со страницы [Releases]([https://github.com](https://github.com/MorrowKing/Chronicle/releases/tag/v1.0)).
+1. Скачайте и запустите `Chronicle_Setup_v1.0.exe` со страницы [Releases](https://github.com/MorrowKing/Chronicle/releases/tag/v1.0).
 2. При первом запуске вставьте свой бесплатный API-ключ RAWG (пошаговая инструкция есть прямо в окне программы).
